@@ -1,0 +1,12 @@
+name: xosvmability
+version: 1.0.0
+main: dev.xo1u.viltrumite.Main
+api-version: '1.21'
+description: Viltrumite core and flight, ported from the Fabric mods
+commands:
+  ability:
+    description: Viltrumite abilities
+    usage: /ability <ability>
+  powers:
+    description: Viltrumite powers and admin
+    usage: /powers <sub>

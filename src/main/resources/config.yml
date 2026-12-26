@@ -1,0 +1,39 @@
+# values copied from ViltrumiteCoreConfig / ViltrumiteConfig of the Fabric mods
+damageReductionPercent: 97
+damageIgnoreThreshold: 0.5
+punchBlockDropChance: 40
+dashBlockDropChance: 40
+bloodEnabled: true
+healFactor: 1.0
+maxFlightSpeed: 9
+throttleSpeed: 0.017
+breakBlocksOnTakeoff: true
+heatEnabled: true
+# flight boost steps used by /ability boost (cycles, wraps to the first)
+boostSteps: [0.3, 0.6, 0.8, 1.0]
+# steering (AnimationClientConfig defaults)
+cruiseTurnRate: 140
+sonicTurnRate: 110
+curveStrength: 0.15
+turnSlowdown: true
+
+# false = no passive protection (no damage reduction, regen, fire/potion immunity). true = original mod behaviour.
+passiveDefense: false
+# crawl pose while flying (seen by other players; your own client may stand you up)
+flightCrawl: true
+
+# EXPERIMENTAL: client-only invisible ceiling that makes your own client crawl while flying level and fast. Can bump/rubber-band on turns.
+flightGhostCeiling: false
+
+# max distance (blocks) to lock onto a target; an existing lock breaks at 1.5x this. Change in game with /powers lockrange <blocks>
+lockRange: 64
+# lock-on: acquisition cone (degrees) around the crosshair; the target nearest the crosshair inside it is picked, and how hard the camera snaps to the target each tick (0.05-1)
+lockCone: 45
+lockSnap: 0.85
+
+# grab slam (new, not in the original mod): flick your view from looking straight up to straight down while holding someone to slam them into the floor
+grabSlam: true
+slamDamage: 15
+slamUpPitch: -50
+slamDownPitch: 50
+slamWindowTicks: 10
